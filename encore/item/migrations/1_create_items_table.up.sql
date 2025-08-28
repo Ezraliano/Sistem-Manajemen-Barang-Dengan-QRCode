@@ -1,0 +1,11 @@
+CREATE TABLE items (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  description TEXT,
+  stock INTEGER DEFAULT 0,
+  qr_code VARCHAR(255) UNIQUE,
+  unit_price DECIMAL(10, 2),
+  price_type VARCHAR(50),
+  location VARCHAR(255),
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);

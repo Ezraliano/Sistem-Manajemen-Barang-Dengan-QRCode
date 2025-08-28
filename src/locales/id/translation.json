@@ -1,0 +1,14 @@
+{
+  "Item Name": "Nama Barang",
+  "Description": "Deskripsi",
+  "Stock": "Stok",
+  "Unit Price": "Harga Satuan",
+  "Price Type": "Jenis Harga",
+  "Location": "Lokasi",
+  "Unit": "Satuan",
+  "Pack": "Pak",
+  "Save": "Simpan",
+  "Edit": "Ubah",
+  "Delete": "Hapus",
+  "Add Item": "Tambah Barang"
+}
